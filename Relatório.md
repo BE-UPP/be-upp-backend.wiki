@@ -19,7 +19,9 @@
                     "label": "<label-text>", // OBRIGATÓRIO
                     "type": "<type>", // OBRIGATÓRIO
                     "content": [ // OBRIGATÓRIO
-                        "<content-id || string>", ..., "<content-id-n || string-n>"
+                        "<content-id || string>", 
+                        ..., 
+                        "<content-id-n || string-n>"
                     ]
                 },
                 ...
